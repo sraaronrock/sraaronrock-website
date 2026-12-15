@@ -11,7 +11,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.1.4",
+    "@astrojs/cloudflare": "^15.0.0",
     "@tailwindcss/vite": "^4.2.2",
     "astro": "^7.4.12",
     "tailwindcss": "^4.2.2",
